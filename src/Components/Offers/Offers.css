@@ -1,0 +1,142 @@
+.offers{
+  background: linear-gradient(180deg, #fcd266, #e1ffea22 80%);
+  padding: 10px 10px 50px 10px;
+}
+
+/* .left-sides{
+  padding-left: 150px;
+} */
+
+.left-sides h1{
+  color: rgb(30, 30, 30);
+  font-weight: 600;
+}
+
+.left-sides p{
+  color: rgb(30, 30, 30);
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.left-sides button{
+  width: 280px;
+  height: 70px;
+  border-radius: 35px;
+  background-color: orangered;
+  border: none;
+  color: white;
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.right-sides{
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: end;
+  /* margin-bottom: 50px; */
+}
+
+@media screen and (max-width: 1200px) {
+  .right-sides img{
+    width: 300px;
+    height: 350px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .offers{
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .left-sides{
+    padding: 0;
+  }
+
+  .left-sides h1{
+    font-size: 40px;
+    color: rgb(30, 30, 30);
+    font-weight: 600;
+  }
+
+  .left-sides p{
+    font-size: 20px;
+  }
+
+  .left-sides button{
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+  }
+
+  .right-sides{
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: end;
+    margin-bottom: 0;
+  }
+  .right-sides img{
+    width: 200px;
+    height: 200px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .left-sides{
+    padding: 10px;
+    text-align: center;
+  }
+
+  .left-sides button{
+    width: 150px;
+    height: 70px;
+    border-radius: 35px;
+    background-color: orangered;
+    border: none;
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 30px;
+    cursor: pointer;
+  }
+
+  .right-sides{
+    padding: 0;
+  }
+
+  .right-sides img{
+    display: none;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .left-sides{
+    padding: 10px;
+    text-align: center;
+  }
+
+  .left-sides button{
+    width: 150px;
+    height: 70px;
+    border-radius: 35px;
+    background-color: orangered;
+    border: none;
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 30px;
+    cursor: pointer;
+  }
+
+  .right-sides{
+    padding: 0;
+  }
+
+  .right-sides img{
+    display: none;
+  }
+}

@@ -1,0 +1,144 @@
+.signinsignup{
+  background-color: rgb(255, 235, 238);
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.signinsignup-container{
+  width: 500px;
+  margin: auto;
+  padding: 40px 60px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.signinsignup-container h1{
+  margin: 20px 0px;
+}
+
+.input-fields{
+  gap: 29px;
+  margin-top: 30px;
+}
+
+.input-fields input{
+  height: 30px;
+  padding-left: 10px;
+  border: 1px solid rgb(195, 195, 195);
+  outline: none;
+  color: rgb(118, 118, 118);
+  font-size: 15px;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  background-color: transparent;
+}
+
+.signinsignup-container button{
+  margin-top: 30px;
+  width: 100%;
+  height: 40px;
+  color: white;
+  background-color: rgb(255, 35, 72);
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+}
+
+.login{
+  margin-top: 20px;
+  color: rgb(118, 118, 118);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.login span{
+  color: rgb(255, 35, 72);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.agree-box{
+  margin-top: 25px;
+  gap: 5px;
+  color: rgb(118, 118, 118);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 768px) {
+  .signinsignup-container{
+    width: 300px;
+    background-color: transparent;
+    padding: 0;
+    border: 1px solid black;
+    border-radius: 10px;
+  }
+  .input-fields{
+    gap: 13px;
+  }
+  .input-fields input{
+  
+    background-color: transparent;
+  }
+
+  .input-fields input::placeholder{
+    font-size: 14px;
+  }
+
+  .signinsignup-container button{
+    margin-top: 0;
+    width: 100px;
+    height: 30px;
+    color: white;
+    background-color: rgb(255, 35, 72);
+    font-size: 16px;
+  }
+
+  .agree-box{
+    font-size: 13px;
+  }
+
+  .login{
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .signinsignup-container{
+    width: 300px;
+    background-color: transparent;
+    padding: 0;
+    border: 1px solid black;
+    border-radius: 10px;
+  }
+  .input-fields{
+    gap: 13px;
+  }
+  .input-fields input{
+  
+    background-color: transparent;
+  }
+
+  .input-fields input::placeholder{
+    font-size: 14px;
+  }
+
+  .signinsignup-container button{
+    margin-top: 0;
+    width: 100px;
+    height: 30px;
+    color: white;
+    background-color: rgb(255, 35, 72);
+    font-size: 16px;
+  }
+
+  .agree-box{
+    font-size: 13px;
+  }
+
+  .login{
+    font-size: 13px;
+  }
+}
